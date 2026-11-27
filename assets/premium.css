@@ -693,3 +693,13 @@ th button:active { background: rgba(255,255,255,.08); transform: translateY(1px)
 
 .audit-footer .button,
 .doc-body .button { min-height: 44px; }
+
+
+/* three-language header */
+@media (max-width: 760px) {
+  .language-switch { order: 2; margin-left: auto; flex: 0 0 auto; }
+  .language-switch button { min-height: 30px; padding: .38rem .48rem; font-size: .62rem; }
+}
+@media (max-width: 430px) {
+  .language-switch button { padding: .34rem .40rem; font-size: .58rem; }
+}

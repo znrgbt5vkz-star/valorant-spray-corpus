@@ -6,9 +6,9 @@
   <meta name="description" content="Bilingual codebook for the VALORANT spray-name translation corpus.">
   <title>Codebook · Spraying Meaning</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=20261117-controls2">
-  <link rel="stylesheet" href="assets/premium.css?v=20261117-controls2">
-  <script src="assets/i18n.js?v=20261117-controls2" defer></script>
+  <link rel="stylesheet" href="assets/style.css?v=20261127-hant">
+  <link rel="stylesheet" href="assets/premium.css?v=20261127-hant">
+  <script src="assets/i18n.js?v=20261127-hant" defer></script>
 </head>
 <body data-lang="en">
   <a class="skip-link" href="#codebook" data-i18n="skip">Skip to content</a>
@@ -25,6 +25,7 @@
       <div class="language-switch" role="group" aria-label="Language">
         <button type="button" data-lang-set="en" data-i18n-aria-label="languageLabel">English</button>
         <button type="button" data-lang-set="zh-Hans" data-i18n-aria-label="languageLabel">简体中文</button>
+        <button type="button" data-lang-set="zh-Hant" data-i18n-aria-label="languageLabel">繁體中文</button>
       </div>
     </div>
   </header>
@@ -207,6 +208,86 @@
               <div class="example-pair"><div><small>正面例子</small>VCT x EDG → VCT x EDG</div><div><small>正面例子</small>Chamber → 尚勃勒</div></div>
               <p><strong>反面例子：</strong>Jett → 捷风是对特工代号的语义／创意中文处理，不是音译。</p>
               <p><strong>边界案例：</strong>KAY/O Punch → K/O重拳保留专名但翻译动作。由于身份核心仍在拉丁字母，因此归为保留。</p>
+            </div>
+          </section>
+        </div>
+        <div data-lang-pane="zh-Hant" hidden>
+          <section id="zh-hant-overview">
+            <h2>總覽</h2>
+            <p>分析單位是一個唯一的英文噴漆名稱及其官方簡體中文譯名。每個配對只賦予一個主要標籤。標籤記錄主要翻譯轉換，而非所有微觀改動。原文形式另以「單詞」、「短語」或「子句」記錄。</p>
+            <p>判定次序：先排除名稱身份主要以拉丁字母保留或音譯的「保留／音譯」；再檢查是否有可辨識的中文成語或文化特定表達取代原文意象；其後檢查譯文是否加入原文沒有的資訊；最後判斷其餘關係屬於直譯、語義改寫或創譯。邊界案例以「哪一種策略最能解釋名稱效果」作判準。</p>
+            <div class="notice"><strong>重要：</strong>這些是分析類別，不代表譯者自覺依循此分類。真實例子可同時包含多種策略；標籤只標示主要轉換。</div>
+          </section>
+
+          <section id="zh-hant-literal">
+            <div class="codebook-entry">
+              <h3>1. 直譯</h3>
+              <p class="codebook-meta"><strong>定義：</strong>譯文保留原文意象、命題及大部分詞彙內容，只作一般語法調整。</p>
+              <p><strong>理論來源：</strong>Vinay &amp; Darbelnet 的直接翻譯程序；意象與命題層面的等值。</p>
+              <p><strong>判定規則：</strong>把英文核心直譯成中文後，檢查譯文是否保留相同意象、參與者與評價，並且沒有加入新概念。</p>
+              <div class="example-pair"><div><small>正面例子</small>Sad Crab → 悲傷螃蟹</div><div><small>正面例子</small>Revolving Door → 旋轉門</div></div>
+              <p><strong>反面例子：</strong>Blep → 貓貓吐舌。譯文加入貓與動作，因此屬顯化而非直譯。</p>
+              <p><strong>邊界案例：</strong>Lights Out → 熄燈雖然英文是慣用語，但中文仍保留「熄燈」意象，因此歸為直譯。</p>
+            </div>
+          </section>
+
+          <section id="zh-hant-paraphrase">
+            <div class="codebook-entry">
+              <h3>2. 語義改寫</h3>
+              <p class="codebook-meta"><strong>定義：</strong>保留核心意思，但大幅改寫措辭、句法或詞彙選擇。</p>
+              <p><strong>理論來源：</strong>Vinay &amp; Darbelnet 的調節與改寫；Nida 動態等值的廣泛功能取向。</p>
+              <p><strong>判定規則：</strong>譯文大致表達相同內容，但回譯後與原文措辭明顯不同；同時沒有加入新資訊，也沒有明顯替換為中文文化表達。</p>
+              <div class="example-pair"><div><small>正面例子</small>Take a Bow → 鞠躬</div><div><small>正面例子</small>What's That? → 什麼情況？</div></div>
+              <p><strong>反面例子：</strong>Break Time → 老鐵困了。譯文建立新的非正式人物語氣與效果，因此屬創譯。</p>
+              <p><strong>邊界案例：</strong>This is Also Fine → 這樣也好把英文評價句改寫為中文會話回應，屬語義改寫而非直譯。</p>
+            </div>
+          </section>
+
+          <section id="zh-hant-transcreation">
+            <div class="codebook-entry">
+              <h3>3. 創譯</h3>
+              <p class="codebook-meta"><strong>定義：</strong>譯者創造新的表達或意象，以保留名稱的趣味、修辭或品牌效果。</p>
+              <p><strong>理論來源：</strong>Gaballo 的創譯論；功能目的論；品牌語言的創造性改寫。</p>
+              <p><strong>判定規則：</strong>直譯或直接改寫雖能解釋原文，卻會失去名稱的主要效果；譯文引入新的措辭、比喻、人物語氣或笑點，同時保留可辨識的功能。</p>
+              <div class="example-pair"><div><small>正面例子</small>Break Time → 老鐵困了</div><div><small>正面例子</small>No Toxicity → 無毒無害</div></div>
+              <p><strong>反面例子：</strong>Good Boy → 乖狗狗保留相同稱呼與評價，因此屬直譯。</p>
+              <p><strong>邊界案例：</strong>No Toxicity → 無毒無害與語義改寫有重疊，因為「無害」概念保留；但其四字口號效果是新造的，因此歸為創譯。</p>
+            </div>
+          </section>
+
+          <section id="zh-hant-explicitation">
+            <div class="codebook-entry">
+              <h3>4. 顯化</h3>
+              <p class="codebook-meta"><strong>定義：</strong>譯文補充原文意象或名稱中隱含的資訊，使人物、動作或情境更明確。</p>
+              <p><strong>理論來源：</strong>Blum-Kulka 的顯化假設；翻譯中為澄清銜接與語境而產生的轉換。</p>
+              <p><strong>判定規則：</strong>指出譯文中一項英文沒有明說、且不是中文語法所必需的具體元素。</p>
+              <div class="example-pair"><div><small>正面例子</small>Blep → 貓貓吐舌</div><div><small>正面例子</small>Bawk Bawk Brimstone → 公雞煉獄</div></div>
+              <p><strong>反面例子：</strong>Sad Crab → 悲傷螃蟹除一般語法表達外沒有新增內容，因此屬直譯。</p>
+              <p><strong>邊界案例：</strong>Yoonseul Frog → 高麗風情小蛙加入文化框架。主要轉換是把韓國聯想說清楚，而非以中國意象替換，因此歸為顯化。</p>
+            </div>
+          </section>
+
+          <section id="zh-hant-cultural">
+            <div class="codebook-entry">
+              <h3>5. 文化替換</h3>
+              <p class="codebook-meta"><strong>定義：</strong>譯文以可辨識的中文成語、諺語或文化特定表達，替換原文意象或說法。</p>
+              <p><strong>理論來源：</strong>Aixelá 的文化特定項；Venuti 的歸化；中文成語與四字格作為本地修辭資源。</p>
+              <p><strong>判定規則：</strong>譯文包含一個既有中文表達，而翻譯選擇需由該文化形式（不只其意義）解釋。</p>
+              <div class="example-pair"><div><small>正面例子</small>All Yuck, No Yum → 味如嚼蠟</div><div><small>正面例子</small>With Sage, Comes Fame → 有賢則名</div></div>
+              <p><strong>反面例子：</strong>What's That? → 什麼情況？雖是中文口語，但不是以文化特定成語替換原文意象。</p>
+              <p><strong>邊界案例：</strong>With Sage, Comes Fame → 有賢則名結合中文諺語式結構與角色名。成語是譯文成立的主要原因，因此歸為文化替換。</p>
+            </div>
+          </section>
+
+          <section id="zh-hant-retention">
+            <div class="codebook-entry">
+              <h3>6. 保留／音譯</h3>
+              <p class="codebook-meta"><strong>定義：</strong>專名、縮寫、數字或品牌元素以拉丁字母保留，或以音譯方式轉入中文。</p>
+              <p><strong>理論來源：</strong>Aixelá 的重複與轉移；專名翻譯與品牌名稱一致性。</p>
+              <p><strong>判定規則：</strong>判斷名稱身份是否主要由原有拉丁形式、數字或語音近似承載。若未翻譯元素仍是名稱核心，則屬部分保留。</p>
+              <div class="example-pair"><div><small>正面例子</small>VCT x EDG → VCT x EDG</div><div><small>正面例子</small>Chamber → 尚勃勒</div></div>
+              <p><strong>反面例子：</strong>Jett → 捷風是對特工代號的語義／創意中文處理，不是音譯。</p>
+              <p><strong>邊界案例：</strong>KAY/O Punch → K/O重拳保留專名但翻譯動作。由於身份核心仍在拉丁字母，因此歸為保留。</p>
             </div>
           </section>
         </div>

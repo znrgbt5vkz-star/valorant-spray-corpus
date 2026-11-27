@@ -62,8 +62,11 @@ def main() -> None:
     for page in PAGES:
         path = ROOT / page
         assert path.exists(), page
+        page_source = path.read_text(encoding="utf-8")
+        for lang in ("en", "zh-Hans", "zh-Hant"):
+            assert f'data-lang-set="{lang}"' in page_source, f"{page}: missing language switch {lang}"
         parser = RefParser()
-        parser.feed(path.read_text(encoding="utf-8"))
+        parser.feed(page_source)
         for ref in parser.refs:
             if ref.startswith(("http://", "https://", "#", "mailto:")):
                 continue
@@ -72,11 +75,12 @@ def main() -> None:
                 assert (ROOT / local).exists(), f"{page}: missing {local}"
 
     codebook = (ROOT / "codebook.html").read_text(encoding="utf-8")
-    assert codebook.count('class="codebook-entry"') == 12  # six in English, six in Simplified Chinese
+    assert codebook.count('class="codebook-entry"') == 18  # six each in English, Simplified and Traditional Chinese
     report = (ROOT / "report.html").read_text(encoding="utf-8")
     for section in ("abstract", "origin", "background", "gap", "questions", "method", "analysis", "conclusion", "reflection", "limits", "references"):
         assert f'id="{section}"' in report
         assert f'id="zh-{section}"' in report
+        assert f'id="zh-hant-{section}"' in report
 
     print(json.dumps({
         "status": "ok",
@@ -84,7 +88,7 @@ def main() -> None:
         "manual_check_sample": len(check_rows),
         "strategy_counts": counts,
         "pages": len(PAGES),
-        "codebook_entries": 12,
+        "codebook_entries": 18,
     }, indent=2, ensure_ascii=False))
 
 

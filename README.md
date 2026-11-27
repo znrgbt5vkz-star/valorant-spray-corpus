@@ -1,6 +1,6 @@
 # Spraying Meaning
 
-A bilingual static corpus-explorer website for the 2026R1 *Translation Technology in the Age of AI* final project.
+A static corpus-explorer website with English, Simplified Chinese and Traditional Chinese interfaces for the 2026R1 *Translation Technology in the Age of AI* final project.
 
 **Topic:** English → Simplified Chinese localisation of VALORANT spray names.
 
@@ -14,7 +14,7 @@ A bilingual static corpus-explorer website for the 2026R1 *Translation Technolog
 - Search, category/source-form/human-check filters, sortable data grid and CSV export.
 - Four linked visualisations: Sankey diagram, heatmap, treemap and scatter plot.
 - URL-synced search and filter state.
-- English/Simplified Chinese interface.
+- English, Simplified Chinese and Traditional Chinese interface.
 - Learning report, codebook, AI use declaration and a 50-item audit page.
 - Reproducible collection/validation scripts.
 

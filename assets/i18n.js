@@ -311,12 +311,173 @@
       of: "/",
       axisSourceLength: "英文名称长度（字符）",
       axisTargetLength: "中文名称长度（字符）"
+    },
+    "zh-Hant": {
+      siteTitle: "噴漆中的意義",
+      navExplorer: "語料庫探索",
+      navReport: "學習報告",
+      navCodebook: "標註手冊",
+      navAudit: "抽查清單",
+      navAI: "AI 使用聲明",
+      languageLabel: "語言",
+      langEnglish: "English",
+      langChinese: "繁體中文",
+      liveArchive: "即時語料檔案",
+      exploreCorpus: "探索語料庫",
+      heroEyebrow: "VALORANT · 英文 → 簡體中文",
+      heroTitle: "噴漆中的意義",
+      heroLead: "以 939 條 VALORANT 噴漆名稱建構全量語料，考察短小、富趣味及帶文化負載的遊戲文本如何由英文本地化為簡體中文。",
+      statEntries: "語料條目",
+      statStrategies: "翻譯策略",
+      statAudit: "人工核查",
+      statVersion: "遊戲資料版本",
+      dataNote: "資料來源：VALORANT-API，release-13.10，擷取於 2026 年 11 月 17 日。本語料為 939 條合格噴漆名稱配對的全量資料。此為由遊戲資料衍生的社群 API，並非 Riot Games 官方 API。",
+      explorerKicker: "互動語料庫探索",
+      searchLabel: "搜尋名稱",
+      searchPlaceholder: "例如：crab、噴射、VCT、貓…",
+      filterStrategy: "翻譯策略",
+      filterForm: "原文形式",
+      filterChecked: "人工核查",
+      filterGroup: "資產類別",
+      all: "全部",
+      checkedYes: "是",
+      checkedNo: "否",
+      applyFilters: "應用篩選",
+      resetFilters: "重設",
+      exportCsv: "匯出目前檢視",
+      copyView: "複製分享連結",
+      linkCopied: "已複製連結",
+      activeFilters: "目前篩選",
+      noActiveFilters: "全部條目",
+      loadingCorpus: "正在載入語料……",
+      dataLoadError: "無法載入語料，請檢查 data/corpus.json 是否可用。",
+      resultsCount: "{n} 條符合結果",
+      showingCount: "顯示 {n} / {total} 條",
+      chartSankeyTitle: "原文形式到翻譯策略的路徑",
+      chartSankeyQuestion: "不同原文名稱形式分別流向哪些翻譯策略？",
+      chartSankeyHelp: "點擊節點或流向以篩選；可用控制項隱藏流量極小的路徑。",
+      minFlow: "最小流量",
+      chartHeatmapTitle: "按原文形式比較策略分布",
+      chartHeatmapQuestion: "單詞、短語與句子型名稱的翻譯策略有何差異？",
+      chartHeatmapHelp: "點擊方格可同時按原文形式與策略篩選；可切換數量和列百分比。",
+      valueMode: "方格數值",
+      counts: "數量",
+      rowPercent: "列百分比",
+      chartTreemapTitle: "語料庫的層級結構",
+      chartTreemapQuestion: "在目前檢視中，各原文形式以哪些策略為主？",
+      chartTreemapHelp: "點擊群組或策略方塊，以進一步篩選語料。",
+      hierarchyMode: "層級排序",
+      formThenStrategy: "原文形式 → 策略",
+      strategyThenForm: "策略 → 原文形式",
+      minEntries: "最小方塊條目數",
+      chartScatterTitle: "名稱長度與翻譯選擇",
+      chartScatterQuestion: "原文字數與譯文長度如何隨翻譯策略變化？",
+      chartScatterHelp: "每一點代表一條噴漆名稱；點擊可聚焦該策略，懸停可檢視詳情。",
+      colorBy: "顏色依據",
+      strategy: "翻譯策略",
+      sourceForm: "原文形式",
+      tableTitle: "語料資料",
+      tableHelp: "點擊原文或譯名可搜尋該名稱；點擊表頭可按該欄排序。",
+      colId: "編號",
+      colSource: "英文名稱",
+      colTarget: "簡體中文名稱",
+      colStrategy: "翻譯策略",
+      colForm: "原文形式",
+      colChecked: "人工核查",
+      colLinks: "來源連結",
+      sourceLink: "英文來源",
+      targetLink: "中文來源",
+      noResults: "沒有符合目前篩選的條目。",
+      strategyLiteral: "直譯",
+      strategyParaphrase: "語義改寫",
+      strategyTranscreation: "創譯",
+      strategyExplicitation: "顯化",
+      strategyCultural: "文化替換",
+      strategyRetention: "保留／音譯",
+      formWord: "單詞",
+      formPhrase: "短語",
+      formClause: "句子／子句",
+      formSymbolic: "符號／數字",
+      groupOther: "其他／系列",
+      groupEsports: "電競",
+      groupEventPass: "活動通行證",
+      groupBattlePass: "戰鬥通行證",
+      groupStore: "商店",
+      groupPremier: "Premier",
+      reportKicker: "學習報告",
+      reportLead: "說明 939 條 VALORANT 噴漆名稱語料庫如何建立、標註與分析。",
+      codebookKicker: "標註框架",
+      codebookLead: "用於分析英譯簡中噴漆名稱本地化的六個可操作類別。",
+      auditKicker: "品質核查",
+      auditLead: "固定抽出的 50 條來源核對與人工審閱樣本。",
+      aiKicker: "透明說明",
+      aiLead: "AI 做了什麼、我核查了什麼，以及流程中曾出現什麼錯誤。",
+      secAbstract: "摘要",
+      secOrigin: "緣起",
+      secBackground: "背景",
+      secGap: "研究缺口",
+      secQuestions: "研究問題",
+      secMethod: "方法",
+      secCorpus: "語料與標註",
+      secAnalysis: "分析",
+      secConclusion: "結論",
+      secReflection: "反思",
+      secLimits: "限制與倫理",
+      secReferences: "參考文獻",
+      secDefinition: "定義",
+      secDecisionRule: "判定規則",
+      secExamples: "例子",
+      secBoundary: "邊界案例",
+      secTheory: "理論來源",
+      qualityStatus: "品質狀態",
+      codebookOverview: "總覽",
+      catLiteral: "1 · 直譯",
+      catParaphrase: "2 · 語義改寫",
+      catTranscreation: "3 · 創譯",
+      catExplicitation: "4 · 顯化",
+      catCultural: "5 · 文化替換",
+      catRetention: "6 · 保留／音譯",
+      aiTools: "工具與模型",
+      aiDivision: "工作分工",
+      aiPrompts: "提示例子",
+      aiError: "AI 的錯誤",
+      aiResponsibility: "責任與限制",
+      auditHow: "如何完成抽查",
+      auditHowText: "逐條打開英文與中文來源記錄，確認兩者 UUID 相同、名稱一致。只有在對照來源後才勾選條目。本頁改動只儲存在此瀏覽器；完成後請匯出結果。",
+      auditProgress: "已核查 {n} / {total}",
+      auditExport: "匯出已核查編號",
+      auditReset: "重設此瀏覽器",
+      auditPending: "待核查",
+      auditConfirmed: "已核查",
+      auditImageAlt: "噴漆圖片",
+      auditCheckLabel: "我已對照兩份來源記錄核查此配對",
+      auditLocalNote: "此抽查頁不會自動改動已發布語料。完成核查後請匯出檔案，再更新專案資料中的 human_checked。",
+      auditEmpty: "正在載入抽查樣本…",
+      auditError: "無法載入抽查樣本。",
+      auditExportEmpty: "請先勾選至少一條再匯出。",
+      footerNote: "此網站為「Translation Technology in the Age of AI（2026R1）」課程作品。語料文本保留其原有語言。VALORANT 及相關資產屬 Riot Games 所有；本教育專案並非 Riot Games 官方認可。",
+      skip: "跳至內容",
+      allData: "全部資料",
+      selectedStrategy: "策略",
+      selectedForm: "原文形式",
+      clearSelection: "清除選擇",
+      apiVerified: "API 已核對",
+      methodShort: "閱讀研究方法",
+      total: "總計",
+      of: "/",
+      axisSourceLength: "英文名稱長度（字元）",
+      axisTargetLength: "中文名稱長度（字元）"
     }
   };
 
   let currentLang = "en";
+  function hashPrefix(lang) {
+    if (lang === "zh-Hans") return "zh-";
+    if (lang === "zh-Hant") return "zh-hant-";
+    return "";
+  }
   function normalizeLang(value) {
-    return value === "zh-Hans" ? "zh-Hans" : "en";
+    return ["en", "zh-Hans", "zh-Hant"].includes(value) ? value : "en";
   }
   function t(key) {
     const table = DICT[currentLang] || DICT.en;
@@ -324,7 +485,7 @@
   }
   function applyLanguage(lang) {
     currentLang = normalizeLang(lang);
-    document.documentElement.lang = currentLang === "zh-Hans" ? "zh-Hans" : "en";
+    document.documentElement.lang = currentLang;
     if (document.body) document.body.dataset.lang = currentLang;
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const value = t(el.dataset.i18n);
@@ -345,8 +506,8 @@
       pane.hidden = pane.dataset.langPane !== currentLang;
     });
     document.querySelectorAll(".doc-nav a[href^='#']").forEach((link) => {
-      if (!link.dataset.baseAnchor) link.dataset.baseAnchor = link.getAttribute("href").replace(/^#/, "").replace(/^zh-/, "");
-      link.setAttribute("href", "#" + (currentLang === "zh-Hans" ? "zh-" : "") + link.dataset.baseAnchor);
+      if (!link.dataset.baseAnchor) link.dataset.baseAnchor = link.getAttribute("href").replace(/^#/, "").replace(/^zh-(?:hans-|hant-)?/, "");
+      link.setAttribute("href", "#" + hashPrefix(currentLang) + link.dataset.baseAnchor);
     });
     window.dispatchEvent(new CustomEvent("languagechange", { detail: { lang: currentLang } }));
   }
@@ -362,8 +523,8 @@
     applyLanguage(lang);
     const hash = window.location.hash.replace(/^#/, "");
     if (hash) {
-      const base = hash.replace(/^zh-/, "");
-      const target = currentLang === "zh-Hans" ? "zh-" + base : base;
+      const base = hash.replace(/^zh-(?:hans-|hant-)?/, "");
+      const target = hashPrefix(currentLang) + base;
       window.history.replaceState(null, "", "#" + target);
       window.setTimeout(() => document.getElementById(target)?.scrollIntoView(), 0);
     }

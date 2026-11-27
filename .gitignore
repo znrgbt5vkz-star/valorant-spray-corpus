@@ -7,3 +7,6 @@ Thumbs.db
 .tools/
 spraying-meaning-site.zip
 evidence/
+
+build/
+.codex-finalizer/

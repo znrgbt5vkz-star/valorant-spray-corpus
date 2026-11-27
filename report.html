@@ -6,9 +6,9 @@
   <meta name="description" content="Learning report for Spraying Meaning, a corpus of 939 VALORANT spray names in English and Simplified Chinese.">
   <title>Learning Report · Spraying Meaning</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=20261117-controls2">
-  <link rel="stylesheet" href="assets/premium.css?v=20261117-controls2">
-  <script src="assets/i18n.js?v=20261117-controls2" defer></script>
+  <link rel="stylesheet" href="assets/style.css?v=20261127-hant">
+  <link rel="stylesheet" href="assets/premium.css?v=20261127-hant">
+  <script src="assets/i18n.js?v=20261127-hant" defer></script>
 </head>
 <body data-lang="en">
   <a class="skip-link" href="#report" data-i18n="skip">Skip to content</a>
@@ -25,6 +25,7 @@
       <div class="language-switch" role="group" aria-label="Language">
         <button type="button" data-lang-set="en" data-i18n-aria-label="languageLabel">English</button>
         <button type="button" data-lang-set="zh-Hans" data-i18n-aria-label="languageLabel">简体中文</button>
+        <button type="button" data-lang-set="zh-Hant" data-i18n-aria-label="languageLabel">繁體中文</button>
       </div>
     </div>
   </header>
@@ -39,6 +40,10 @@
       <div data-lang-pane="zh-Hans" hidden>
         <h1>喷漆中的意义</h1>
         <p>VALORANT 喷漆名称的英译简中本地化</p>
+      </div>
+        <div data-lang-pane="zh-Hant" hidden>
+        <h1>噴漆中的意義</h1>
+        <p>VALORANT 噴漆名稱的英譯簡中本地化</p>
       </div>
       <p data-i18n="reportLead">How a 939-entry VALORANT spray-name corpus was built, classified and interpreted.</p>
     </section>
@@ -329,6 +334,145 @@
 
           <section id="zh-references">
             <h2>参考文献</h2>
+            <ul>
+              <li>Aixelá, J. F. (1996). Culture-specific items in translation. In R. Álvarez &amp; M. C.-Á. Vidal (Eds.), <em>Translation, Power, Subversion</em>.</li>
+              <li>Blum-Kulka, S. (1986). Shifts of cohesion and coherence in translation. In J. House &amp; S. Blum-Kulka (Eds.), <em>Interlingual and Intercultural Communication</em>.</li>
+              <li>Gaballo, V. (2012). Exploring the boundaries of transcreation in specialized translation. <em>ESP Across Cultures</em>, 9, 95–113.</li>
+              <li>Valdeón, R. A. (2022). <em>Translation and the Contemporary Novel</em>. Routledge.</li>
+              <li>Venuti, L. (1995). <em>The Translator's Invisibility: A History of Translation</em>. Routledge.</li>
+              <li>Vinay, J.-P., &amp; Darbelnet, J. (1958/1995). <em>Comparative Stylistics of French and English: A Methodology for Translation</em>.</li>
+              <li>VALORANT-API. (2026). <em>VALORANT game data and assets</em>, release-13.10. Retrieved 17 November 2026 from https://valorant-api.com/</li>
+            </ul>
+          </section>
+        </div>
+        <div data-lang-pane="zh-Hant" hidden>
+          <section id="zh-hant-abstract">
+            <h2>摘要</h2>
+            <p class="abstract">本研究考察短小、富趣味且帶文化負載的遊戲物件名稱如何由英文本地化為簡體中文。語料庫收錄 VALORANT-API release-13.10 中經篩選與去重後的全部 939 條合格英中噴漆名稱。每條記錄均以 UUID 連結英文與中文來源。每個名稱配對歸入六類翻譯策略之一：直譯、語義改寫、創譯、顯化、文化替換，以及保留／音譯。分析結合桑基圖、熱力圖、樹狀圖與散點圖。主要發現有三：第一，沒有任何單一策略佔絕對優勢，但直譯、語義改寫與創譯合計接近四分之三；第二，單詞名稱明顯較常使用創譯，而短語名稱較常容許直譯；第三，文化替換與顯化雖屬選擇性策略，卻在處理雙關、意象與文化參照時格外突出。遊戲本地化因此不只是術語替換，而是在空間限制下管理簡潔度、幽默、辨識度與品牌聲音。</p>
+          </section>
+
+          <section id="zh-hant-origin">
+            <h2>緣起</h2>
+            <p>我選擇 VALORANT，因為語言本身就是這款遊戲身份的一部分。武器、特工、報點、造型系列與噴漆名稱會被玩家反覆使用，甚至進入日常遊戲詞彙。噴漆尤其吸引我：它們只是小型裝飾物件，但名稱往往包含笑話、迷因、文化引用或態度，單靠詞典對應無法保留。</p>
+            <p>實際可行性同樣重要。VALORANT-API 提供具穩定 UUID 的英中對應記錄，因此可以建立並核查 939 條語料，而不需要虛構例子或只依賴截圖。這個題目因此把 FPS 遊戲興趣與可追溯、可重現的資料流程結合起來。</p>
+          </section>
+
+          <section id="zh-hant-background">
+            <h2>背景</h2>
+            <p>遊戲本地化是一種受限制的翻譯。界面空間有限，術語需要保持可學習性，而本地化名稱既要描述物件，也要作為品牌標籤運作。在 VALORANT 中，噴漆不只是物件名稱，也是可收藏的身份表達：玩家用噴漆慶祝、嘲弄、展示支持或引用遊戲時刻。</p>
+            <p>因此，噴漆名稱很適合翻譯研究。譯者需要判斷名稱「在做什麼」，而不只是「說了什麼」。直譯可能保留資訊但失去笑點；文化替換可能保留笑點但改變意象；創譯可能保留玩家體驗，卻與原文表面距離很遠。理論分析因此必須同時考慮功能、受眾與品牌聲音。</p>
+          </section>
+
+          <section id="zh-hant-gap">
+            <h2>研究缺口</h2>
+            <p>現有遊戲本地化研究多集中於對白、界面、術語一致性或單一大型作品，較少注意短小的裝飾性名稱。這類名稱同時包含極短篇幅、文字遊戲、視覺語境與社群知識等難題。教學型小型專案亦存在實際缺口：資料往往不是太大而難以檢查，就是抽取方式過於選擇性，無法支持透明論證。</p>
+            <p>本研究以一個界線清晰、類型一致的物件，處理大量官方名稱。它不試圖概括 VALORANT 的全部本地化，而是追問：當資料來源、篩選過程、分類與轉換過程都可見時，939 個名稱能揭示什麼。</p>
+          </section>
+
+          <section id="zh-hant-questions">
+            <h2>研究問題</h2>
+            <ol>
+              <li>在 939 條語料中，哪些翻譯策略最常見？</li>
+              <li>原文名稱的形式（單詞、短語、子句）與所選策略有何關係？</li>
+              <li>當直譯無法奏效時，幽默、意象與文化參照如何處理？</li>
+              <li>策略分布如何反映 VALORANT 簡中本地化在忠實度、玩家體驗與品牌身份之間的平衡？</li>
+            </ol>
+          </section>
+
+          <section id="zh-hant-method">
+            <h2>方法</h2>
+            <h3>資料收集</h3>
+            <p>資料於 2026 年 11 月 17 日從 VALORANT-API release-13.10 取得，使用 <code>/v1/sprays</code> 端點及 <code>language=en-US</code>、<code>language=zh-CN</code> 參數。兩份回應以 UUID 對齊。942 條 API 記錄經精確配對去重並移除一條未解決的佔位記錄後，得到 939 個合格唯一英中配對。</p>
+            <h3>語料範圍</h3>
+            <p>所有合格配對均被保留，因此這是該 API 快照中可用噴漆名稱的全量普查，而非 500 條抽樣。語料規模因此超過 PDF 的 500 條最低要求，也避免了挑選樣本的問題。另以固定種子抽取 50 條，用於人工抽查。</p>
+            <h3>清理與欄位</h3>
+            <p>標註時只移除反覆出現的英文後綴 <em>Spray</em> 與中文後綴 <em>噴漆</em>，完整官方名稱仍保留在 <code>source_text</code> 與 <code>target_text</code>。每條記錄包含英中來源網址、UUID、資產類別、原文形式、策略與人工核查狀態。程序亦檢查非空欄位、UUID 一對一對齊及精確重複。</p>
+            <h3>標註</h3>
+            <p>每個配對依六類標註手冊賦予一個主要策略。分類問題是「譯文主要如何處理原文名稱」，而不是「是否保留每一個詞」。首輪標註由 AI 協助，再就例子作內部一致性檢查。這是明確限制：50 條人工抽查另行公布，只有在作者完成核查後，語料才可視為完全人工驗證。</p>
+          </section>
+
+          <section id="zh-hant-corpus">
+            <h2>語料與標註</h2>
+            <div class="report-grid">
+              <div class="metric-box"><strong>939</strong><span>合格名稱配對</span></div>
+              <div class="metric-box"><strong>939</strong><span>篩選後的全量語料</span></div>
+              <div class="metric-box"><strong>50</strong><span>固定人工抽查樣本</span></div>
+              <div class="metric-box"><strong>6</strong><span>翻譯策略類別</span></div>
+            </div>
+            <table class="table-simple">
+              <thead><tr><th>策略</th><th>條目</th><th>比例</th></tr></thead>
+              <tbody>
+                <tr><td>創譯</td><td>236</td><td>25.1%</td></tr>
+                <tr><td>語義改寫</td><td>232</td><td>24.7%</td></tr>
+                <tr><td>直譯</td><td>212</td><td>22.6%</td></tr>
+                <tr><td>顯化</td><td>108</td><td>11.5%</td></tr>
+                <tr><td>保留／音譯</td><td>76</td><td>8.1%</td></tr>
+                <tr><td>文化替換</td><td>75</td><td>8.0%</td></tr>
+              </tbody>
+            </table>
+            <div class="notice"><strong>品質狀態：</strong>所有條目均已通過 UUID 在英中端點間配對。專案作者已完成固定 50 條人工抽查，且這 50 條均已標記為 <code>human_checked=yes</code>。其餘 889 條仍標記為 <code>no</code>，避免聲稱進行過尚未執行的人工核查。</div>
+          </section>
+
+          <section id="zh-hant-analysis">
+            <h2>分析</h2>
+            <h3>1. 策略分布</h3>
+            <p>創譯是最多的類別（236 條，25.1%），其後是語義改寫（232 條，24.7%）與直譯（212 條，22.6%）。三者合計佔 72.4%。結果不支持把本地化簡單描述為全面「歸化」或「異化」。本地化團隊似乎逐條判斷，採用最能保留名稱功能、同時改動最少的方法。</p>
+            <p>保留策略相對較少（76 條，8.1%），但電競標識、拉丁字母品牌與數字在資料中十分顯眼。看見 <em>VCT x EDG</em> 或 <em>Clutch</em> 原樣保留時，讀者可能覺得語料比實際數字更偏向外來化。這說明顯著性與頻率不一定一致。</p>
+
+            <h3>2. 原文形式到策略的路徑</h3>
+            <p>桑基圖顯示原文形式與策略的關係。短語是最大的來源組別（645 條），其中直譯 176 條、語義改寫 171 條。單詞名稱的行為不同：221 條單詞中有 105 條（47.5%）使用創譯，而 645 條短語中只有 117 條（18.1%）。當原文可供翻譯的語法材料較少，本地化團隊往往建立完整中文表達，而不是強行一對一對應。</p>
+            <p>圖中亦顯示保留策略分散於三種主要形式，而顯化較集中於短語型名稱。這與以下理解一致：短語提供可被說明的意象或情境，單詞則往往只是品牌概念，需要重新建構。</p>
+
+            <h3>3. 按原文形式的策略輪廓</h3>
+            <p>熱力圖使對比更易比較。短語型名稱中，直譯佔 27.3%，語義改寫佔 26.5%；單詞型名稱中，創譯佔 47.5%，直譯只佔 12.2%。子句型名稱有 72 條，另有 1 條符號型名稱，因此百分比應謹慎解讀；子句型名稱的語義改寫多於直譯。</p>
+            <p>這種模式支持「形式敏感」的本地化理解：來源單位越小，譯者越需要補充語境或創造新的表達框架；較長單位提供較多語義錨點，因此容許較直譯或近直譯的方案。</p>
+
+            <h3>4. 語料庫的層級</h3>
+            <p>樹狀圖把同一語料呈現為層級。在預設檢視中，龐大的短語分支以直譯與語義改寫為主，但創譯分支仍然明顯。切換至「策略 → 原文形式」後，可以看到相反視角：創譯特別與單詞名稱相關，而直譯集中於短語。</p>
+            <p>樹狀圖的價值不在於產生另一個結論，而在於呈現規模。百分比列表可能掩蓋某一群組佔語料的多大比例；方塊面積則令不均衡分布立即可見。</p>
+
+            <h3>5. 名稱長度與翻譯選擇</h3>
+            <p>散點圖比較英文與中文字元長度。保留策略的平均長度比最高（0.92），主要因為中文字串仍保留拉丁字母名稱。顯化次之（0.51），反映新增的語境資訊。直譯與語義改寫的比率較低（約 0.37 與 0.38），部分原因是精簡中文字元取代較長英文字串。這些長度比不能直接等同語義增減，但有助解釋不同策略在界面上的視覺差異。</p>
+
+            <h3>6. 轉換例子</h3>
+            <table class="table-simple">
+              <thead><tr><th>英文</th><th>簡體中文</th><th>解讀</th></tr></thead>
+              <tbody>
+                <tr><td>Blep</td><td>貓貓吐舌</td><td>顯化：聲音變成貓的可見動作。</td></tr>
+                <tr><td>Break Time</td><td>老鐵困了</td><td>創譯：一般休息變成非正式的玩家角色語氣。</td></tr>
+                <tr><td>All Yuck, No Yum</td><td>味如嚼蠟</td><td>文化替換：以中文成語取代英文對比。</td></tr>
+                <tr><td>VCT x EDG</td><td>VCT x EDG</td><td>保留：電競身份完整保留。</td></tr>
+                <tr><td>Sad Crab</td><td>悲傷螃蟹</td><td>直譯：意象與評價意義保持穩定。</td></tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section id="zh-hant-conclusion">
+            <h2>結論</h2>
+            <p>語料顯示的本地化實踐既非全面直譯，也非全面創造。直譯、語義改寫與創譯構成核心；顯化、文化替換與保留則作為針對性方案。最強的模式與形式有關：短小原文較少使用直譯，較常被重新創造，因為語義錨點較少，效果需要由精簡中文重新承載。</p>
+            <p>對玩家而言，結果是一組在中文中讀起來自然、同時仍可辨識為 VALORANT 的名稱。對翻譯研究而言，此案例說明等值不足以作為遊戲本地化的單一標準。關鍵問題不只是中文名稱是否「對應」英文，而是它能否同時作為收藏標籤、笑話、社交訊號與品牌語言發揮作用。</p>
+          </section>
+
+          <section id="zh-hant-reflection">
+            <h2>反思</h2>
+            <p>最重要的收穫是：乾淨的資料流程會改變論證品質。我最初的計劃是使用 FPS 商店頁描述，但試驗性抽取發現可對齊片段不足，分析單位亦過於鬆散。改用噴漆名稱後，母體、來源 ID 與翻譯問題都變得更清晰。</p>
+            <p>AI 在收集、對齊、建立網站與首輪分類方面十分有效，但並非可靠的翻譯品質裁判。部分名稱包含雙關或社群引用，單看英文字串無法確定；也有一些標註正好落在語義改寫與創譯的邊界。因此，標註手冊與抽查樣本不是裝飾，而是人工判斷必須接手的節點。</p>
+            <p>下一版可加入推出語境、完成 50 條抽查、計算兩次標註之間的一致性，並比較玩家卡面名稱等第二類物件，以判斷這種模式是噴漆獨有，還是更廣泛的 VALORANT 命名實踐。</p>
+          </section>
+
+          <section id="zh-hant-limits">
+            <h2>限制與倫理</h2>
+            <ul>
+              <li>資料來源是從遊戲資料衍生的社群 API，並非 Riot Games 官方資料服務。網站記錄版本與擷取日期，以便審核。</li>
+              <li>語料包含此 API 快照中的全部 939 個合格配對，但快照本身有時間限制，不能推廣為所有遊戲本地化的普遍規律。</li>
+              <li>每條記錄只賦予一個主要策略。真實本地化常混合多種策略；標註手冊以主要轉換為判準。</li>
+              <li>首輪策略標註由 AI 協助。固定 50 條抽查用以明示人工驗證仍待完成，而不是隱藏此步驟。</li>
+              <li>網站只發布短名稱與來源連結，不重製完整遊戲資產、受版權保護檔案或個人資料。</li>
+            </ul>
+          </section>
+
+          <section id="zh-hant-references">
+            <h2>參考文獻</h2>
             <ul>
               <li>Aixelá, J. F. (1996). Culture-specific items in translation. In R. Álvarez &amp; M. C.-Á. Vidal (Eds.), <em>Translation, Power, Subversion</em>.</li>
               <li>Blum-Kulka, S. (1986). Shifts of cohesion and coherence in translation. In J. House &amp; S. Blum-Kulka (Eds.), <em>Interlingual and Intercultural Communication</em>.</li>
